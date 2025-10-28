@@ -1,0 +1,158 @@
+body {
+  background-color: #e3e3e3;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Conteneur général */
+.wrapper {
+  max-width: 1160px;
+  margin: 20px auto;
+  background-color: #f0f8ff;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- HEADER --- */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  background-color: #17abb3;
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+
+#photo img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 2px solid white;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  cursor: zoom-in;
+}
+
+#photo img:hover {
+  transform: scale(1.1);
+}
+
+#identite {
+  text-align: center;
+  color: white;
+  max-width: 700px;
+}
+
+#identite h1 {
+  margin: 0;
+  font-size: 1.8em;
+}
+
+#identite h2 {
+  margin: 5px 0 15px 0;
+  font-size: 1.2em;
+}
+
+.infos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px 50px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.info-item img {
+  width: 20px;
+  height: 20px;
+}
+
+/* --- MAIN --- */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  margin-top: 30px;
+}
+
+.gauche {
+  flex: 1;
+  text-align: left;
+  max-width: 450px;
+  background-color: #e3e3e3;
+}
+
+.centres {
+  flex: 1.3;
+  text-align: center;
+  max-width: 650px;
+}
+
+h2 {
+  border-bottom: 2px solid #17abb3;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* Effet au survol des formations */
+article .formation {
+  border-left: 3px solid transparent;
+  background-color: #f0f8ff;
+  padding: 15px;
+  margin: 10px 0;
+  transition: all 0.3s ease;
+}
+
+article .formation:hover {
+  background-color: #e3e3e3;
+  border-left: 3px solid #17abb3;
+  cursor: pointer;
+}
+
+/* --- FOOTER --- */
+footer {
+  background-color: #17abb3;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 40px;
+}
+
+.reseaux strong {
+  display: none;
+}
+
+.reseaux .liens-reseaux {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 15px;
+}
+
+.reseaux a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+  color: white;
+  transition: transform 0.2s;
+}
+
+.reseaux a:hover {
+  transform: scale(1.1);
+}
+
+.reseaux img {
+  width: 24px;
+  height: 24px;
+}
